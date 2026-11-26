@@ -1,0 +1,16 @@
+   [tool.beeware]
+   project_name = "Chochak Expense"
+   bundle_name = "chochak_expense"
+   identifier = "com.chochak.expense"
+   minimum_package_version = "0.1.0"
+
+   [tool.beeware.app]
+   requires = [
+       "toga-android",
+   ]
+
+   [tool.beeware.app.android]
+   permissions = [
+       "android.permission.WRITE_EXTERNAL_STORAGE",
+       "android.permission.READ_EXTERNAL_STORAGE",
+   ]
